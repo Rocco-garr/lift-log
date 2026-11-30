@@ -1,19 +1,19 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-11-29",
   "goal": 185,
   "startMax": 170,
   "startDate": "2026-10-19",
   "note": "This week: arms Friday, legs (Day 4) Saturday, skip Day 5. Leg soreness after your first real leg day is normal and fades fast. Saturday, stop 2–3 reps short on everything.",
   "review": {
-    "week": 5,
-    "date": "2026-11-22",
-    "summary": "4 of 5 workouts this week (Friday was missed), with PRs on Smith squat (125×8), incline curls, triceps pushdowns and reverse flys. Monday’s bench came up short at 150 (3, 4, 4, 3 reps against 4×5), so next Monday’s 4×3 drops to 145 instead of jumping to 165, while Thursday and Saturday stay at 140. Shoulder press now starts at the 30s you used, and hammer curls, stuck at 25 for four weeks, become regular dumbbell curls.",
+    "week": 6,
+    "date": "2026-11-29",
+    "summary": "4 of 5 workouts this week (Friday’s legs and glutes day was missed), with PRs on bench (155×4, best estimate 176), lat pulldown, leg press and split squats. Monday’s bench went past the plan — you did 155×4 twice instead of 4×3 at 145 — and Thursday’s 4×6 at 140 was perfect, so next week’s planned deload stays on with Thursday nudged up to 120. Incline curls go up to 25 after a clean 3×12, and dumbbell curls now start at 20.",
     "changes": [
-      "Week 6 day1: 165 → 145 lb (missed reps on 4×5 @ 150: 3, 4, 4, 3)",
-      "Shoulder Press (Dumbbell): weight set to 30 lb",
-      "Day 3: Hammer Curl (Dumbbell) → Bicep Curl (Dumbbell) (stalled at 25 lb for 4 weeks, first set stuck at 8)"
+      "Week 7 day3: 115 → 120 lb (Monday’s bench beat the plan at 155×4 and felt good; Thursday hit 4×6 @ 140)",
+      "Incline Curl (Dumbbell): 20 → 25 lb",
+      "Bicep Curl (Dumbbell): weight set to 20 lb"
     ],
-    "next": "Leave enough time on Monday to own all 4×3 at 145 with clean reps, then get Friday’s legs and glutes day in."
+    "next": "Treat the deload as a real easy week (all bench sets should feel smooth), then get all five days in, including Friday’s legs and glutes."
   },
   "graphs": [
     "Bench Press (Barbell)",
@@ -157,7 +157,7 @@
       "day3": {
         "sets": 3,
         "reps": 6,
-        "weight": 115
+        "weight": 120
       },
       "day5": {
         "sets": 3,
@@ -403,7 +403,7 @@
           "name": "Bicep Curl (Dumbbell)",
           "sets": 3,
           "reps": "8-12",
-          "weight": null,
+          "weight": 20,
           "rest": 60,
           "effort": "1 rep short. Last set to failure."
         },
@@ -512,7 +512,7 @@
           "name": "Incline Curl (Dumbbell)",
           "sets": 3,
           "reps": "10-12",
-          "weight": 20,
+          "weight": 25,
           "rest": 60,
           "effort": "1 rep short. Last set to failure."
         },
