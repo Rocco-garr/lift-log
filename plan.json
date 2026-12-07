@@ -1,19 +1,21 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "goal": 185,
   "startMax": 170,
   "startDate": "2026-10-19",
   "note": "This week: arms Friday, legs (Day 4) Saturday, skip Day 5. Leg soreness after your first real leg day is normal and fades fast. Saturday, stop 2–3 reps short on everything.",
   "review": {
-    "week": 6,
-    "date": "2026-11-29",
-    "summary": "4 of 5 workouts this week (Friday’s legs and glutes day was missed), with PRs on bench (155×4, best estimate 176), lat pulldown, leg press and split squats. Monday’s bench went past the plan — you did 155×4 twice instead of 4×3 at 145 — and Thursday’s 4×6 at 140 was perfect, so next week’s planned deload stays on with Thursday nudged up to 120. Incline curls go up to 25 after a clean 3×12, and dumbbell curls now start at 20.",
+    "week": 7,
+    "date": "2026-12-06",
+    "summary": "4 of 5 workouts during the deload week, even while sick — Friday’s legs and glutes day was missed again. Bench felt strong the whole week (135×8 on Monday and Saturday, 145 for 6, 5, 5 on Thursday), so next week picks up 5 lb above your last real top sets: 160 for Monday’s 4×3, 145 on Thursday and 140 on Saturday. PRs on leg extension, dumbbell curls, chest press and reverse fly; close-grip bench goes up after a clean 3×8, and barbell curls and rope pushdowns, stuck for weeks, get swapped.",
     "changes": [
-      "Week 7 day3: 115 → 120 lb (Monday’s bench beat the plan at 155×4 and felt good; Thursday hit 4×6 @ 140)",
-      "Incline Curl (Dumbbell): 20 → 25 lb",
-      "Bicep Curl (Dumbbell): weight set to 20 lb"
+      "Week 8 day1: 170 → 160 lb (capped at 5 lb over your last working bench, 155×4 in week 6)",
+      "Week 8 day5: 145 → 140 lb (hit 3×8 @ 135 this week; +5, not +10, and 140×8 wasn’t completed in week 6)",
+      "Bench Press - Close Grip (Barbell): 115 → 120 lb",
+      "Day 3: Bicep Curl (Barbell) → Cable Curl (stuck at 60 lb for 4 weeks, sets stuck at 12, 10, 6–8); find your weight",
+      "Day 5: Triceps Pushdown (Cable) → Triceps Pushdown (Bar) (no progress at 57 lb for 3 weeks); find your weight"
     ],
-    "next": "Treat the deload as a real easy week (all bench sets should feel smooth), then get all five days in, including Friday’s legs and glutes."
+    "next": "Get healthy, then own Monday’s 4×3 at 160 with clean reps and get all five days in — Friday’s legs and glutes day has been missed three weeks running."
   },
   "graphs": [
     "Bench Press (Barbell)",
@@ -171,7 +173,7 @@
       "day1": {
         "sets": 4,
         "reps": 3,
-        "weight": 170
+        "weight": 160
       },
       "day3": {
         "sets": 4,
@@ -181,7 +183,7 @@
       "day5": {
         "sets": 3,
         "reps": 8,
-        "weight": 145
+        "weight": 140
       }
     },
     {
@@ -379,7 +381,7 @@
           "name": "Bench Press - Close Grip (Barbell)",
           "sets": 3,
           "reps": "6-8",
-          "weight": 115,
+          "weight": 120,
           "rest": 120,
           "effort": "Stop 1–2 reps short."
         },
@@ -392,10 +394,10 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
-          "name": "Bicep Curl (Barbell)",
+          "name": "Cable Curl",
           "sets": 3,
           "reps": "8-12",
-          "weight": 60,
+          "weight": null,
           "rest": 60,
           "effort": "1 rep short. Last set to failure."
         },
@@ -517,13 +519,12 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
-          "name": "Triceps Pushdown (Cable)",
+          "name": "Triceps Pushdown (Bar)",
           "sets": 3,
           "reps": "10-15",
-          "weight": 50,
+          "weight": null,
           "rest": 60,
-          "effort": "1 rep short. Last set to failure.",
-          "note": "Both arms, rope. Spread the rope at the bottom."
+          "effort": "1 rep short. Last set to failure."
         },
         {
           "name": "Reverse Fly (Machine)",
