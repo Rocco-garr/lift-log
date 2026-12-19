@@ -1,8 +1,10 @@
 // Lift Log service worker: app works offline; plan.json is fetched fresh when online.
-const VERSION = "ll-v6";
+const VERSION = "ll-v7";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./plan.json", "./icon-192.png", "./icon-512.png", "./apple-touch-icon.png"];
 
 self.addEventListener("install", e => {
+  // Take over right away: a page stuck on white can't show the "New version ready" banner.
+  self.skipWaiting();
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)));
 });
 self.addEventListener("activate", e => {
