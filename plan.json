@@ -1,21 +1,19 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "goal": 185,
   "startMax": 170,
   "startDate": "2026-10-19",
   "note": "This week: arms Friday, legs (Day 4) Saturday, skip Day 5. Leg soreness after your first real leg day is normal and fades fast. Saturday, stop 2–3 reps short on everything.",
   "review": {
-    "week": 8,
-    "date": "2026-12-13",
-    "summary": "3 of 5 this week — Friday’s legs and glutes day and Saturday’s bench day weren’t logged. Bench looked great: all 12 reps at 155 on Monday and a 145×8 opener on Thursday, a new estimated max of 184 (close-grip PR too). Next week Monday goes to 160 (5 lb over what you actually lifted), Thursday to 150, and Saturday to 140.",
+    "week": 9,
+    "date": "2026-12-20",
+    "summary": "4 of 5 this week. Friday’s glute and hamstring day was the only one not logged (second Friday in a row). Monday bench was clean, all 12 reps at 155, so next Monday goes to 160 for 3×2, and the 185 test moves back a week to keep every jump at 5 lb. Thursday and Saturday bench came up short on reps, so those don’t go up. Cable curl PR at 50×12 and an incline Smith PR too.",
     "changes": [
-      "Week 9 day1: 175 → 160 lb (hit 4×3 @ 155; capped at +5 over the weight you lifted)",
-      "Week 9 day3: 145 → 150 lb (hit 4×6 @ 145; +5)",
-      "Week 9 day5: 145 → 140 lb (Saturday missed; last day-5 bench was 135×8, so +5, not +10)",
-      "Leg Extension (Machine): 150 → 140 lb (8 reps on set 1, below 10)",
-      "Cable Curl: weight set to 50 lb"
+      "Week 10 day1: 180 → 160 lb (hit 4×3 @ 155; capped at +5 over the weight you lifted)",
+      "Week 11 added: 3×2 @ 165 / 140 / 140 (week 10 was 25 lb under the test, so one more +5 step); 185 test moves to week 12",
+      "Triceps Pushdown (Bar): weight set to 50 lb"
     ],
-    "next": "Hit all five days, especially Friday legs and Saturday bench, and own 160 for 4×3 on Monday; the 185 test will likely slide a week to keep the jumps at 5 lb."
+    "next": "Get all five days in, especially Friday, and lift the 160 that’s on the plan Monday instead of dropping to 155."
   },
   "graphs": [
     "Bench Press (Barbell)",
@@ -211,7 +209,7 @@
       "day1": {
         "sets": 3,
         "reps": 2,
-        "weight": 180
+        "weight": 160
       },
       "day3": {
         "sets": 3,
@@ -226,6 +224,25 @@
     },
     {
       "week": 11,
+      "label": "3×2",
+      "day1": {
+        "sets": 3,
+        "reps": 2,
+        "weight": 165
+      },
+      "day3": {
+        "sets": 3,
+        "reps": 6,
+        "weight": 140
+      },
+      "day5": {
+        "sets": 3,
+        "reps": 6,
+        "weight": 140
+      }
+    },
+    {
+      "week": 12,
       "label": "Test 185",
       "day1": {
         "sets": 1,
@@ -522,7 +539,7 @@
           "name": "Triceps Pushdown (Bar)",
           "sets": 3,
           "reps": "10-15",
-          "weight": null,
+          "weight": 50,
           "rest": 60,
           "effort": "1 rep short. Last set to failure."
         },
