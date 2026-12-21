@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "goal": 185,
   "startMax": 170,
   "startDate": "2026-10-19",
@@ -625,6 +625,68 @@
           "weight": null,
           "rest": 45,
           "effort": "To failure."
+        }
+      ]
+    },
+    {
+      "id": "home-chest",
+      "label": "Home",
+      "name": "Chest · Dumbbells ≤30",
+      "weekday": null,
+      "replaces": "day1",
+      "exercises": [
+        {
+          "name": "Dumbbell Fly",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 75,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Goes first on purpose, so the 30s feel heavier on the presses. Slow on the way down, deep stretch."
+        },
+        {
+          "name": "Bench Press (Dumbbell)",
+          "sets": 4,
+          "reps": "12-20",
+          "weight": 30,
+          "rest": 90,
+          "effort": "1–2 reps short. Last set to failure.",
+          "note": "3 sec down, 1 sec pause at the bottom, press hard."
+        },
+        {
+          "name": "Incline Bench Press (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": 30,
+          "rest": 90,
+          "effort": "1–2 reps short. Last set to failure.",
+          "note": "Same tempo: 3 down, 1 pause."
+        },
+        {
+          "name": "Squeeze Press (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": 30,
+          "rest": 75,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "name": "Deficit Push-Up",
+          "sets": 3,
+          "reps": "10-25",
+          "weight": null,
+          "rest": 75,
+          "effort": "To failure.",
+          "note": "Hands on the dumbbells. Loaded backpack once 25 is easy (log the pack weight)."
+        },
+        {
+          "name": "Skull Crusher (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Then the finisher, no rest: flys to failure → presses to failure → push-ups to failure. Don't log it."
         }
       ]
     },
@@ -1457,6 +1519,46 @@
       "swaps": [
         "Lying Leg Raise",
         "Reverse Crunch"
+      ]
+    },
+    "Squeeze Press (Dumbbell)": {
+      "m": "Chest (inner)",
+      "e": "Dumbbell",
+      "inc": 5,
+      "how": "Flat bench, palms facing each other, dumbbells touching over your chest. Crush them together the whole set while you lower to your chest and press back up.",
+      "swaps": [
+        "Bench Press (Dumbbell)",
+        "Dumbbell Fly"
+      ]
+    },
+    "Deficit Push-Up": {
+      "m": "Chest",
+      "e": "Bodyweight",
+      "inc": 10,
+      "how": "Hands on two dumbbells, shoulder width. Body straight, lower until your chest drops below the handles, press all the way up.",
+      "swaps": [
+        "Decline Push-Up",
+        "Push-Up (Weighted)"
+      ]
+    },
+    "Decline Push-Up": {
+      "m": "Upper chest",
+      "e": "Bodyweight",
+      "inc": 10,
+      "how": "Feet on the bench, hands just outside your shoulders. Body straight, chest to an inch off the floor, press up fully.",
+      "swaps": [
+        "Deficit Push-Up",
+        "Push-Up (Weighted)"
+      ]
+    },
+    "Skull Crusher (Dumbbell)": {
+      "m": "Triceps",
+      "e": "Dumbbell",
+      "inc": 5,
+      "how": "Lie flat, a dumbbell in each hand, palms facing each other, arms straight over your shoulders. Bend only at the elbows to lower beside your head, then straighten.",
+      "swaps": [
+        "Skull Crusher (Barbell)",
+        "Triceps Extension (Cable)"
       ]
     }
   }

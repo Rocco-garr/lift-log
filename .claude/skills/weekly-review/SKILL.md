@@ -76,6 +76,8 @@ Work through the tables in order. Every edit you decide on becomes one string in
 
 ### 4a. Attendance (5 planned: Mon, Tue, Thu, Fri, Sat; optional Sunday abs never count)
 
+A `home-chest` session (template with `"replaces": "day1"`) counts as that week's Day 1.
+
 | Sessions | Do |
 |---|---|
 | 4–5 | Normal progression (4b and 4c). |
@@ -92,7 +94,8 @@ Compare each logged set on day1/day3/day5 with `benchWeeks[week]`'s target for t
 | Crushed | Hit, plus `feel` Easy or notes saying it was easy, **or** any set's e1RM ≥ next week's day1 weight + 10 | as planned, never above the planned step. You may add 5 lb to next week's day3 and day5 (do it when `feel` is Easy/Good, skip it when Hard). |
 | Small miss | one set ≥ 2 reps short, or two sets 1 short | repeat this week's day1 weight (keep next week's sets × reps) |
 | Big miss | two or more sets ≥ 2 short, ≥ 4 reps short in total, or a set not done | this week's day1 weight − 5 lb |
-| No day1 session | — | as planned (4a decides) |
+| No day1 session (no `home-chest` either) | — | as planned (4a decides) |
+| `home-chest` instead of day1 | — (no barbell at home) | repeat this week's day1 weight (keep next week's sets × reps), and say so in `changes` |
 
 Then:
 
@@ -112,6 +115,7 @@ Use the most recent session this week that contains the exercise (by its own nam
 | set 1 < bottom of the range | `weight −= inc` |
 | anything else, or not trained this week | hold |
 | template `weight` is `null` | set it to the weight logged on the last set |
+| `home-chest` template (dumbbells at home only go to 30 lb) | never raise a weight above 30, never stall-swap, and never rename its exercises. At 30 with every set at the top: leave it and suggest a slower tempo or more reps in `next`. Fill in `null` weights normally. |
 | bodyweight (library `e` "Bodyweight", or logged `w` 0) and every set at top | leave `weight`; in `next` suggest added load (dumbbell between the feet, plate on the back), or more reps if `inc` is 0 |
 | assisted (the note says to log the assist as the weight) | inverted: every set at top → assist − inc; set 1 below bottom → assist + inc; at 0 it's bodyweight |
 | same weight, no increase possible, 3 consecutive weeks | **stalled.** Main lifts (`library[name].main`): narrow the range one notch (8-12 → 6-10, 10-15 → 8-12). Isolation/machine work: swap for the first `library[name].swaps` entry not already in any template; keep sets/reps/rest/effort, `weight` null unless it was logged before. Say why in `changes`. |
