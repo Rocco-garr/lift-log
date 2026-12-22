@@ -58,6 +58,8 @@ export function templates(){
 export const readyMade = () => S.ready.map(t=>({ ...t, kind:"ready", exercises:applyEdits(t.exercises, S.changes.days[t.id]) }));
 export const findTemplate = id => templates().find(t=>t.id===id) || readyMade().find(t=>t.id===id) || null;
 export const coreTemplates = () => templates().filter(t=>t.kind==="plan" && !t.optional && t.weekday!=null);
+/* The home version of a gym day (home-day1…home-day5, linked by "replaces"). */
+export const homeVersion = id => templates().find(t=>t.replaces===id) || null;
 export const plannedPerWeek = () => coreTemplates().length || 5;
 export function countsForWeek(s){ const t=(S.plan?.templates||[]).find(x=>x.id===s.templateId); return !t?.optional && !(S.ready.find(x=>x.id===s.templateId)?.place==="cardio"); }
 export const weekSessions = w => doneSessions().filter(s=>weekOf(s.date)===w && countsForWeek(s));

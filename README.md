@@ -35,7 +35,7 @@ Rocco's workout app: a web app served by GitHub Pages from `main`, installed on 
 
 ## plan.json
 
-`updated`, `goal` (185), `startMax`, `startDate` (a Monday; plan week N counts from it), `note`, `review` `{week,date,summary,changes[],next}`, `graphs`, `benchWeeks[]` `{week,label,day1,day3,day5: {sets,reps,weight,note?}}`, `templates[]` (`day1`–`day5` with `weekday`, plus extras; `optional` ones don't count toward the week; `replaces` counts as another day), `library{}` (form cues, weight step `inc`, swaps). Template exercises: `{id, name, sets, reps, weight, rest, effort, note?}`; `"bench":"day1"` takes that week's numbers from `benchWeeks`.
+`updated`, `goal` (185), `startMax`, `startDate` (a Monday; plan week N counts from it), `note`, `review` `{week,date,summary,changes[],next}`, `graphs`, `benchWeeks[]` `{week,label,day1,day3,day5: {sets,reps,weight,note?}}`, `templates[]` (`day1`–`day5` with `weekday`, plus extras; `optional` ones don't count toward the week; `replaces` counts as another day: `home-day1`–`home-day5` are the home versions, and the leg ones are abs on purpose), `library{}` (form cues, weight step `inc`, swaps). Template exercises: `{id, name, sets, reps, weight, rest, effort, note?}`; `"bench":"day1"` takes that week's numbers from `benchWeeks`.
 
 ## Private repo: `lift-log-data`
 

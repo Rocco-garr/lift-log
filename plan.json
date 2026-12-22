@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "goal": 185,
   "startMax": 170,
   "startDate": "2026-10-19",
-  "note": "This week: arms Friday, legs (Day 4) Saturday, skip Day 5. Leg soreness after your first real leg day is normal and fades fast. Saturday, stop 2–3 reps short on everything.",
+  "note": "Every weekday has a home version in the Workouts tab. Leg days turn into abs at home.",
   "review": {
     "week": 9,
     "date": "2026-12-20",
@@ -278,28 +278,9 @@
           "note": "Main lift. Weight follows the bench plan."
         },
         {
-          "id": "day1.incline-bench-press-smith-machine",
-          "name": "Incline Bench Press (Smith Machine)",
-          "sets": 3,
-          "reps": "8-10",
-          "weight": 80,
-          "rest": 120,
-          "effort": "Stop 1–2 reps short."
-        },
-        {
-          "id": "day1.pec-fly-machine",
-          "name": "Pec Fly (Machine)",
-          "sets": 2,
-          "reps": "12-15",
-          "weight": 105,
-          "rest": 90,
-          "effort": "Last set to failure.",
-          "note": "Pause 1 sec in the full stretch at the back of each rep. Do 3 sets on any week you miss Day 5."
-        },
-        {
           "id": "day1.lat-pulldown-cable",
           "name": "Lat Pulldown (Cable)",
-          "sets": 3,
+          "sets": 4,
           "reps": "8-12",
           "weight": 140,
           "rest": 90,
@@ -309,11 +290,40 @@
         {
           "id": "day1.seated-row-machine",
           "name": "Seated Row (Machine)",
-          "sets": 3,
+          "sets": 4,
           "reps": "8-12",
           "weight": 150,
           "rest": 90,
           "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "day1.incline-bench-press-smith-machine",
+          "name": "Incline Bench Press (Smith Machine)",
+          "sets": 3,
+          "reps": "8-10",
+          "weight": 80,
+          "rest": 120,
+          "effort": "Stop 1–2 reps short."
+        },
+        {
+          "id": "day1.lateral-raise-dumbbell",
+          "name": "Lateral Raise (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Start light. 10s or 15s is plenty."
+        },
+        {
+          "id": "day1.pec-fly-machine",
+          "name": "Pec Fly (Machine)",
+          "sets": 2,
+          "reps": "12-15",
+          "weight": 105,
+          "rest": 90,
+          "effort": "Last set to failure.",
+          "note": "Pause 1 sec in the full stretch at the back of each rep."
         }
       ]
     },
@@ -396,7 +406,7 @@
     {
       "id": "day3",
       "label": "Day 3",
-      "name": "Volume Bench + Arms",
+      "name": "Volume Bench + Shoulders + Arms",
       "weekday": 4,
       "exercises": [
         {
@@ -408,15 +418,6 @@
           "note": "1-second pause on your chest every rep."
         },
         {
-          "id": "day3.bench-press-close-grip-barbell",
-          "name": "Bench Press - Close Grip (Barbell)",
-          "sets": 3,
-          "reps": "6-8",
-          "weight": 120,
-          "rest": 120,
-          "effort": "Stop 1–2 reps short."
-        },
-        {
           "id": "day3.shoulder-press-dumbbell",
           "name": "Shoulder Press (Dumbbell)",
           "sets": 3,
@@ -424,6 +425,35 @@
           "weight": 30,
           "rest": 90,
           "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "day3.seated-cable-row",
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": "8-12",
+          "weight": null,
+          "rest": 90,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Cables packed? Swap to a machine or T-bar row."
+        },
+        {
+          "id": "day3.lateral-raise-cable",
+          "name": "Lateral Raise (Cable)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "day3.bench-press-close-grip-barbell",
+          "name": "Bench Press - Close Grip (Barbell)",
+          "sets": 2,
+          "reps": "6-8",
+          "weight": 120,
+          "rest": 120,
+          "effort": "Stop 1–2 reps short.",
+          "note": "After shoulders now, so expect a rep or two less. That's fine."
         },
         {
           "id": "day3.cable-curl",
@@ -435,18 +465,9 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
-          "id": "day3.bicep-curl-dumbbell",
-          "name": "Bicep Curl (Dumbbell)",
-          "sets": 3,
-          "reps": "8-12",
-          "weight": 20,
-          "rest": 60,
-          "effort": "1 rep short. Last set to failure."
-        },
-        {
           "id": "day3.triceps-extension-cable",
           "name": "Triceps Extension (Cable)",
-          "sets": 3,
+          "sets": 2,
           "reps": "10-15",
           "weight": 40,
           "rest": 60,
@@ -525,7 +546,7 @@
     {
       "id": "day5",
       "label": "Day 5",
-      "name": "Bench Frequency + Arm Pump",
+      "name": "Bench + Back + Arms",
       "weekday": 6,
       "exercises": [
         {
@@ -536,11 +557,11 @@
           "effort": "Stop 1–2 reps short."
         },
         {
-          "id": "day5.chest-press-machine",
-          "name": "Chest Press (Machine)",
-          "sets": 3,
+          "id": "day5.t-bar-row",
+          "name": "T-Bar Row",
+          "sets": 4,
           "reps": "8-12",
-          "weight": 110,
+          "weight": null,
           "rest": 90,
           "effort": "1 rep short. Last set to failure."
         },
@@ -555,6 +576,24 @@
           "note": "Lean forward a little. Use the assisted dip machine if you can't get 6 clean bodyweight reps, and type the assist amount as the weight. Less assist over time = progress."
         },
         {
+          "id": "day5.reverse-fly-machine",
+          "name": "Reverse Fly (Machine)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": 90,
+          "rest": 60,
+          "effort": "Last set to failure."
+        },
+        {
+          "id": "day5.lateral-raise-dumbbell",
+          "name": "Lateral Raise (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
           "id": "day5.incline-curl-dumbbell",
           "name": "Incline Curl (Dumbbell)",
           "sets": 3,
@@ -566,29 +605,11 @@
         {
           "id": "day5.triceps-pushdown-bar",
           "name": "Triceps Pushdown (Bar)",
-          "sets": 3,
+          "sets": 2,
           "reps": "10-15",
           "weight": 50,
           "rest": 60,
           "effort": "1 rep short. Last set to failure."
-        },
-        {
-          "id": "day5.reverse-fly-machine",
-          "name": "Reverse Fly (Machine)",
-          "sets": 3,
-          "reps": "12-15",
-          "weight": 90,
-          "rest": 60,
-          "effort": "Last set to failure."
-        },
-        {
-          "id": "day5.cable-crunch",
-          "name": "Cable Crunch",
-          "sets": 3,
-          "reps": "10-15",
-          "weight": 50,
-          "rest": 45,
-          "effort": "To failure."
         }
       ]
     },
@@ -667,9 +688,318 @@
       ]
     },
     {
+      "id": "home-day1",
+      "label": "Home",
+      "name": "Chest, Back + Shoulders",
+      "weekday": null,
+      "replaces": "day1",
+      "exercises": [
+        {
+          "id": "home-day1.bench-press-dumbbell",
+          "name": "Bench Press (Dumbbell)",
+          "sets": 4,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 90,
+          "effort": "1–2 reps short.",
+          "note": "3 sec down, 1 sec pause at the bottom."
+        },
+        {
+          "id": "home-day1.chest-supported-row-dumbbell",
+          "name": "Chest-Supported Row (Dumbbell)",
+          "sets": 4,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 75,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day1.incline-bench-press-dumbbell",
+          "name": "Incline Bench Press (Dumbbell)",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": 35,
+          "rest": 90,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day1.one-arm-row-dumbbell",
+          "name": "One-Arm Row (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Each arm. Pause at the top."
+        },
+        {
+          "id": "home-day1.lateral-raise-dumbbell",
+          "name": "Lateral Raise (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": null,
+          "rest": 45,
+          "effort": "1 rep short. Last set to failure."
+        }
+      ]
+    },
+    {
+      "id": "home-day2",
+      "label": "Home",
+      "name": "Abs + Core",
+      "weekday": null,
+      "replaces": "day2",
+      "exercises": [
+        {
+          "id": "home-day2.reverse-crunch",
+          "name": "Reverse Crunch",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short.",
+          "note": "Curl your hips off the floor. Slow on the way down."
+        },
+        {
+          "id": "home-day2.bicycle-crunch",
+          "name": "Bicycle Crunch",
+          "sets": 3,
+          "reps": "15-25",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day2.lying-leg-raise",
+          "name": "Lying Leg Raise",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short.",
+          "note": "Stop before your lower back lifts."
+        },
+        {
+          "id": "home-day2.side-plank",
+          "name": "Side Plank",
+          "sets": 2,
+          "reps": "30-45",
+          "weight": null,
+          "rest": 30,
+          "effort": "Hold the full time.",
+          "note": "Seconds, each side."
+        },
+        {
+          "id": "home-day2.dead-bug",
+          "name": "Dead Bug",
+          "sets": 2,
+          "reps": "8-12/side",
+          "weight": null,
+          "rest": 30,
+          "effort": "Slow and controlled."
+        },
+        {
+          "id": "home-day2.superman-back-extension",
+          "name": "Superman Back Extension",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short.",
+          "note": "Works the back side of your core."
+        }
+      ]
+    },
+    {
+      "id": "home-day3",
+      "label": "Home",
+      "name": "Chest, Shoulders + Arms",
+      "weekday": null,
+      "replaces": "day3",
+      "exercises": [
+        {
+          "id": "home-day3.bench-press-dumbbell",
+          "name": "Bench Press (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 90,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day3.shoulder-press-dumbbell",
+          "name": "Shoulder Press (Dumbbell)",
+          "sets": 3,
+          "reps": "8-15",
+          "weight": 30,
+          "rest": 90,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day3.bent-over-row-dumbbell",
+          "name": "Bent-Over Row (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 75,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day3.lateral-raise-dumbbell",
+          "name": "Lateral Raise (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": null,
+          "rest": 45,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day3.incline-curl-dumbbell",
+          "name": "Incline Curl (Dumbbell)",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": 20,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day3.overhead-extension-dumbbell",
+          "name": "Overhead Extension (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "One dumbbell, both hands."
+        }
+      ]
+    },
+    {
+      "id": "home-day4",
+      "label": "Home",
+      "name": "Abs + One Easy Leg Lift",
+      "weekday": null,
+      "replaces": "day4",
+      "exercises": [
+        {
+          "id": "home-day4.romanian-deadlift-dumbbell",
+          "name": "Romanian Deadlift (Dumbbell)",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 75,
+          "effort": "1–2 reps short.",
+          "note": "The only leg work here. It covers your hamstrings without wiping you out. Skip it if you feel rough."
+        },
+        {
+          "id": "home-day4.crunch",
+          "name": "Crunch",
+          "sets": 3,
+          "reps": "12-20",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short.",
+          "note": "Hold a dumbbell on your chest once 20 is easy."
+        },
+        {
+          "id": "home-day4.russian-twist",
+          "name": "Russian Twist",
+          "sets": 3,
+          "reps": "10-15/side",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day4.lying-leg-raise",
+          "name": "Lying Leg Raise",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short."
+        },
+        {
+          "id": "home-day4.plank-weighted",
+          "name": "Plank (Weighted)",
+          "sets": 3,
+          "reps": "30-60",
+          "weight": null,
+          "rest": 45,
+          "effort": "Hold the full time.",
+          "note": "Seconds. No weight needed."
+        }
+      ]
+    },
+    {
+      "id": "home-day5",
+      "label": "Home",
+      "name": "Back, Shoulders + Arms",
+      "weekday": null,
+      "replaces": "day5",
+      "exercises": [
+        {
+          "id": "home-day5.one-arm-row-dumbbell",
+          "name": "One-Arm Row (Dumbbell)",
+          "sets": 4,
+          "reps": "12-20",
+          "weight": 35,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure.",
+          "note": "Each arm."
+        },
+        {
+          "id": "home-day5.deficit-push-up",
+          "name": "Deficit Push-Up",
+          "sets": 3,
+          "reps": "8-20",
+          "weight": null,
+          "rest": 75,
+          "effort": "1–2 reps short.",
+          "note": "Hands on the dumbbells."
+        },
+        {
+          "id": "home-day5.arnold-press-dumbbell",
+          "name": "Arnold Press (Dumbbell)",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": null,
+          "rest": 75,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day5.reverse-fly-dumbbell",
+          "name": "Reverse Fly (Dumbbell)",
+          "sets": 3,
+          "reps": "15-20",
+          "weight": null,
+          "rest": 45,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day5.hammer-curl-dumbbell",
+          "name": "Hammer Curl (Dumbbell)",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": 25,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure."
+        },
+        {
+          "id": "home-day5.skull-crusher-dumbbell",
+          "name": "Skull Crusher (Dumbbell)",
+          "sets": 3,
+          "reps": "12-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1 rep short. Last set to failure."
+        }
+      ]
+    },
+    {
       "id": "home-chest",
       "label": "Home",
-      "name": "Chest · Dumbbells ≤30",
+      "name": "Chest only",
       "weekday": null,
       "replaces": "day1",
       "exercises": [
@@ -688,7 +1018,7 @@
           "name": "Bench Press (Dumbbell)",
           "sets": 4,
           "reps": "12-20",
-          "weight": 30,
+          "weight": 35,
           "rest": 90,
           "effort": "1–2 reps short. Last set to failure.",
           "note": "3 sec down, 1 sec pause at the bottom, press hard."
@@ -698,7 +1028,7 @@
           "name": "Incline Bench Press (Dumbbell)",
           "sets": 3,
           "reps": "12-15",
-          "weight": 30,
+          "weight": 35,
           "rest": 90,
           "effort": "1–2 reps short. Last set to failure.",
           "note": "Same tempo: 3 down, 1 pause."
@@ -708,7 +1038,7 @@
           "name": "Squeeze Press (Dumbbell)",
           "sets": 3,
           "reps": "12-15",
-          "weight": 30,
+          "weight": 35,
           "rest": 75,
           "effort": "1 rep short. Last set to failure."
         },
@@ -1613,6 +1943,87 @@
       "swaps": [
         "Skull Crusher (Barbell)",
         "Triceps Extension (Cable)"
+      ]
+    },
+    "T-Bar Row": {
+      "m": "Back (mid)",
+      "e": "Barbell",
+      "inc": 10,
+      "how": "Chest up, back flat, knees soft. Pull the handle to your upper stomach and squeeze your shoulder blades for a second. Lower until your arms are straight. No jerking with your hips.",
+      "swaps": [
+        "Seated Row (Machine)",
+        "Seated Cable Row",
+        "One-Arm Row (Dumbbell)"
+      ]
+    },
+    "Lateral Raise (Cable)": {
+      "m": "Side delts",
+      "e": "Cable",
+      "inc": 5,
+      "how": "Pulley at the bottom, stand side-on, handle in the far hand. Raise out to shoulder height leading with the elbow. Lower slow and don't let the stack touch.",
+      "swaps": [
+        "Lateral Raise (Dumbbell)",
+        "Seated Lateral Raise (Dumbbell)"
+      ]
+    },
+    "Seated Lateral Raise (Dumbbell)": {
+      "m": "Side delts",
+      "e": "Dumbbell",
+      "inc": 5,
+      "how": "Sit tall at the end of a bench. Raise out to shoulder height with soft elbows. Sitting stops you from swinging.",
+      "swaps": [
+        "Lateral Raise (Dumbbell)",
+        "Lateral Raise (Cable)"
+      ]
+    },
+    "Bent-Over Row (Dumbbell)": {
+      "m": "Back (mid)",
+      "e": "Dumbbell",
+      "inc": 5,
+      "how": "Hinge at the hips until your chest is close to level with the floor, back flat. Pull both dumbbells to your hips and squeeze for a second. Lower slow.",
+      "swaps": [
+        "One-Arm Row (Dumbbell)",
+        "Chest-Supported Row (Dumbbell)"
+      ]
+    },
+    "Arnold Press (Dumbbell)": {
+      "m": "Shoulders",
+      "e": "Dumbbell",
+      "inc": 5,
+      "how": "Start with palms facing you at chin height. Turn them out as you press overhead, then reverse it on the way down. Keep your ribs down, don't lean back.",
+      "swaps": [
+        "Shoulder Press (Dumbbell)",
+        "Lateral Raise (Dumbbell)"
+      ]
+    },
+    "Bicycle Crunch": {
+      "m": "Obliques",
+      "e": "Bodyweight",
+      "inc": 0,
+      "how": "Hands by your ears, lower back flat. Bring one elbow toward the opposite knee while the other leg straightens. Slow and controlled, count each side as one rep.",
+      "swaps": [
+        "Russian Twist",
+        "Crunch"
+      ]
+    },
+    "Russian Twist": {
+      "m": "Obliques",
+      "e": "Bodyweight",
+      "inc": 5,
+      "how": "Sit back until your abs switch on, chest up. Turn your shoulders side to side, not just your arms. Hold a light dumbbell once it's easy.",
+      "swaps": [
+        "Bicycle Crunch",
+        "Side Plank"
+      ]
+    },
+    "Superman Back Extension": {
+      "m": "Lower back",
+      "e": "Bodyweight",
+      "inc": 0,
+      "how": "Face down, arms out in front. Lift your chest and legs a few inches, hold for a second, lower slow. Look at the floor so your neck stays straight.",
+      "swaps": [
+        "Romanian Deadlift (Dumbbell)",
+        "Reverse Fly (Dumbbell)"
       ]
     }
   }

@@ -16,6 +16,7 @@ function effort(ex, L){
   if (L.kind==="cardio") return "Easy means you can talk in full sentences. Hard means a few words at a time.";
   if (L.kind==="time") return "Hold until your position starts to slip, then stop.";
   if (ex.bench) return "Every rep moves clean. If one slows to a grind, rack it. Never to failure on bench, and use a spotter or safeties when it's heavy.";
+  if (e.startsWith("easy")) return "Easy today. Stop with 3–4 good reps left on every set.";
   if (e.includes("last set")) return `Sets 1–${Math.max(1,n-1)}: stop with 1 good rep left. Last set: go until you can't finish a rep with good form.`;
   if (e.includes("to failure")) return "Every set until the next rep would break down. Burning isn't failure.";
   return "Stop with 1–2 good reps left.";

@@ -81,7 +81,7 @@ Work through the tables in order. Every edit you decide on becomes one string in
 
 ### 4a. Attendance (5 planned: Mon, Tue, Thu, Fri, Sat; optional Sunday abs never count)
 
-A `home-chest` session (template with `"replaces": "day1"`) counts as that week's Day 1.
+A **home version** (any template with `"replaces": "dayN"`: `home-day1`…`home-day5`, `home-chest`) counts as that week's day N. If he logs both, count the day once. The home leg days are abs on purpose: never call them a missed leg day, and never add leg work to them.
 
 | Sessions | Do |
 |---|---|
@@ -99,8 +99,9 @@ Compare each logged set on day1/day3/day5 with `benchWeeks[week]`'s target for t
 | Crushed | Hit, plus `feel` Easy or notes saying it was easy, **or** any set's e1RM ≥ next week's day1 weight + 10 | as planned, never above the planned step. You may add 5 lb to next week's day3 and day5 (do it when `feel` is Easy/Good, skip it when Hard). |
 | Small miss | one set ≥ 2 reps short, or two sets 1 short | repeat this week's day1 weight (keep next week's sets × reps) |
 | Big miss | two or more sets ≥ 2 short, ≥ 4 reps short in total, or a set not done | this week's day1 weight − 5 lb |
-| No day1 session (no `home-chest` either) | — | as planned (4a decides) |
-| `home-chest` instead of day1 | — (no barbell at home) | repeat this week's day1 weight (keep next week's sets × reps), and say so in `changes` |
+| No day1 session (no home version either) | — | as planned (4a decides) |
+| Home version instead of day1 | — (no barbell at home) | repeat this week's day1 weight (keep next week's sets × reps), and say so in `changes` |
+| Home version instead of day3 or day5 | — | that day's bench weight holds next week; day1 is judged on its own |
 
 Then:
 
@@ -112,7 +113,7 @@ Then:
 
 ### 4c. Accessories (every non-bench template exercise, double progression)
 
-Use the most recent session this week that contains the exercise (by its own name, or as the `swappedFrom` of a replacement). Range `"8-12"` → bottom 8, top 12; `"10"` or `"10/leg"` → bottom = top = 10.
+Judge each template from its own sessions first (`templateId`), because the same exercise can have a different rep range at home. Otherwise use the most recent session this week that contains the exercise (by its own name, or as the `swappedFrom` of a replacement). Range `"8-12"` → bottom 8, top 12; `"10"` or `"10/leg"` → bottom = top = 10.
 
 | Observation | Action |
 |---|---|
@@ -120,7 +121,7 @@ Use the most recent session this week that contains the exercise (by its own nam
 | set 1 < bottom of the range | `weight −= inc` |
 | anything else, or not trained this week | hold |
 | template `weight` is `null` | set it to the weight logged on the last set |
-| `home-chest` template (dumbbells at home only go to 30 lb) | never raise a weight above 30, never stall-swap, and never rename its exercises. At 30 with every set at the top: leave it and suggest a slower tempo or more reps in `next`. Fill in `null` weights normally. |
+| home templates (id starts `home-`; the heaviest dumbbells he has logged at home are 35 lb) | never raise a weight above 35 unless he logs a heavier one there, never stall-swap, and never rename the exercises. At 35 with every set at the top: leave it and suggest a slower tempo or more reps in `next`. Fill in `null` weights normally. |
 | bodyweight (library `e` "Bodyweight", or logged `w` 0) and every set at top | leave `weight`; in `next` suggest added load (dumbbell between the feet, plate on the back), or more reps if `inc` is 0 |
 | assisted (the note says to log the assist as the weight) | inverted: every set at top → assist − inc; set 1 below bottom → assist + inc; at 0 it's bodyweight |
 | same weight, no increase possible, 3 consecutive weeks | **stalled.** Main lifts (`library[name].main`): narrow the range one notch (8-12 → 6-10, 10-15 → 8-12). Isolation/machine work: swap for the first `library[name].swaps` entry not already in any template; keep sets/reps/rest/effort, `weight` null unless it was logged before. Say why in `changes`. |
@@ -186,7 +187,7 @@ for(const t of p.templates) for(const x of t.exercises){
   if(t.optional) continue;   // optional templates log seconds/sides; not reviewed
   if(x.bench){ if(!["day1","day3","day5"].includes(x.bench)) bad.push(`${t.id}: bad bench ref ${x.bench}`); continue; }
   if(!isInt(x.sets)||typeof x.reps!=="string"||!(x.weight===null||typeof x.weight==="number")||!isInt(x.rest)) bad.push(`${t.id}: "${x.name}" sets/reps/weight/rest types wrong`);
-  if(!/^\d+(-\d+)?(\/leg)?$/.test(x.reps)) bad.push(`${t.id}: "${x.name}" reps "${x.reps}" is not N, N-M, N/leg or N-M/leg`); }
+  if(!/^\d+(-\d+)?(\/(leg|side))?$/.test(x.reps)) bad.push(`${t.id}: "${x.name}" reps "${x.reps}" is not N, N-M, N/leg, N-M/leg or N-M/side`); }
 for(const [n,e] of Object.entries(L)){ if(!e.m||!e.e||typeof e.inc!=="number"||!e.how||!Array.isArray(e.swaps)) bad.push(`library "${n}" missing m/e/inc/how/swaps`);
   for(const s of e.swaps||[]) if(!L[s]) bad.push(`library "${n}" swap "${s}" is not in library`); }
 for(const g of p.graphs) if(!L[g]) bad.push(`graphs: "${g}" is not in library`);

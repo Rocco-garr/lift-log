@@ -199,6 +199,9 @@ export function trimToTime(exs, mins, ctx){
   return out.filter(e=>e.sets);
 }
 
+/* Sick day: same exercises, about a third fewer sets, nowhere near failure, no weight increases. */
+export const easyDay = exs => exs.map(e=>({ ...e, sets:Math.max(1,Math.min(e.sets,2)), effort:"Easy. Stop 3–4 reps early.", easy:true }));
+
 /* ---------- the insight list ---------- */
 export function insights(ctx){
   const out=[], g=GOALS[ctx.goal]||GOALS.lean, done=ctx.sessions, add=o=>out.push(o);
@@ -224,7 +227,7 @@ export function insights(ctx){
   } else add({ id:"weigh-in", sev:1, title:"Log your bodyweight", text:`${{cut:"Losing fat",lean:"Building muscle",gain:"Gaining"}[ctx.goal]||"Recovery"} depends on which way your weight is moving. Weigh in 3 mornings a week. The trainer needs 4 weigh-ins across 2 weeks before it says anything about food.`, conf:"rule", refs:["deficit"], act:{type:"weigh",label:"Log weight"} });
 
   // a scheduled day that never gets done
-  const core=(ctx.templates||[]).filter(T=>!T.optional && T.weekday!=null), span=daysBetween(done[done.length-1].date,ctx.today), LEGS=["quads","hamstrings","glutes"], hits=(e,ms)=>(ctx.lib(e.name)?.d||[]).some(m=>ms.includes(m)), seen=T=>done.filter(s=>s.templateId===T.id && daysBetween(s.date,ctx.today)<28).length;
+  const core=(ctx.templates||[]).filter(T=>!T.optional && T.weekday!=null), span=daysBetween(done[done.length-1].date,ctx.today), LEGS=["quads","hamstrings","glutes"], hits=(e,ms)=>(ctx.lib(e.name)?.d||[]).some(m=>ms.includes(m)), stands=T=>[T.id,...(ctx.templates||[]).filter(x=>x.replaces===T.id).map(x=>x.id)], seen=T=>done.filter(s=>stands(T).includes(s.templateId) && daysBetween(s.date,ctx.today)<28).length;
   const skipped=T=>{ const ss=done.filter(s=>s.templateId===T.id).slice(0,4); return ss.length<3 ? [] : T.exercises.filter((e,i)=>i>=2 && e.name!==ctx.protect?.name && ss.filter(s=>!(s.exercises||[]).some(y=>[y.name,y.swappedFrom].some(n=>n===e.name||n===e.orig) && real(y).length)).length>=3); };
   if (span>=21) for (const T of core.filter(T=>!seen(T))){
     const m=setsByMuscle(T.exercises,ctx.lib), top=MUSCLES.filter(x=>m[x]>=3).sort((x,y)=>m[y]-m[x]).slice(0,2), best=T.exercises.filter(e=>hits(e,top)).slice(0,2), leg=top.some(x=>LEGS.includes(x));
@@ -280,7 +283,7 @@ export function insights(ctx){
 }
 
 /* ---------- places ---------- */
-export const PLACES = { gym:{ name:"Gym" }, home:{ name:"Home", note:"Dumbbells to 30 lb and a bench" }, none:{ name:"No equipment" } };
+export const PLACES = { gym:{ name:"Gym" }, home:{ name:"Home", note:"Dumbbells to 35 lb and a bench" }, none:{ name:"No equipment" } };
 const AT_HOME=new Set(["Dumbbell","Bodyweight"]);
 export function canDoAt(L, place){
   if (!L) return false; if (place==="gym") return !["pool","bike"].includes(L.needs);
