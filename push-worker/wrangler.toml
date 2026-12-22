@@ -1,0 +1,14 @@
+name = "lift-log-push"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[vars]
+PAIRING = "1"   # change the number to let a new phone pair after a reinstall
+
+[[durable_objects.bindings]]
+name = "TIMERS"
+class_name = "RestTimer"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["RestTimer"]

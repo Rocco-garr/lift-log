@@ -270,6 +270,7 @@
       "weekday": 1,
       "exercises": [
         {
+          "id": "day1.bench-press-barbell",
           "name": "Bench Press (Barbell)",
           "bench": "day1",
           "rest": 180,
@@ -277,6 +278,7 @@
           "note": "Main lift. Weight follows the bench plan."
         },
         {
+          "id": "day1.incline-bench-press-smith-machine",
           "name": "Incline Bench Press (Smith Machine)",
           "sets": 3,
           "reps": "8-10",
@@ -285,6 +287,7 @@
           "effort": "Stop 1–2 reps short."
         },
         {
+          "id": "day1.pec-fly-machine",
           "name": "Pec Fly (Machine)",
           "sets": 2,
           "reps": "12-15",
@@ -294,6 +297,7 @@
           "note": "Pause 1 sec in the full stretch at the back of each rep. Do 3 sets on any week you miss Day 5."
         },
         {
+          "id": "day1.lat-pulldown-cable",
           "name": "Lat Pulldown (Cable)",
           "sets": 3,
           "reps": "8-12",
@@ -303,6 +307,7 @@
           "note": "Wide grip"
         },
         {
+          "id": "day1.seated-row-machine",
           "name": "Seated Row (Machine)",
           "sets": 3,
           "reps": "8-12",
@@ -319,6 +324,7 @@
       "weekday": 2,
       "exercises": [
         {
+          "id": "day2.squat-smith-machine",
           "name": "Squat (Smith Machine)",
           "sets": 4,
           "reps": "6-8",
@@ -328,6 +334,7 @@
           "note": "Main quad lift. Feet slightly in front of the bar, sit straight down to at least parallel. 95 = bar + 25s; adjust the first week. If the hack squat gets fixed, either one works."
         },
         {
+          "id": "day2.leg-press",
           "name": "Leg Press",
           "sets": 3,
           "reps": "10-12",
@@ -336,6 +343,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day2.bulgarian-split-squat-dumbbell",
           "name": "Bulgarian Split Squat (Dumbbell)",
           "sets": 3,
           "reps": "8-12/leg",
@@ -345,6 +353,7 @@
           "note": "Dumbbell in each hand"
         },
         {
+          "id": "day2.leg-extension-machine",
           "name": "Leg Extension (Machine)",
           "sets": 3,
           "reps": "10-15",
@@ -353,6 +362,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day2.hip-adduction-machine",
           "name": "Hip Adduction (Machine)",
           "sets": 3,
           "reps": "10-15",
@@ -362,6 +372,7 @@
           "note": "The machine where you squeeze your legs together"
         },
         {
+          "id": "day2.calf-press-on-leg-press",
           "name": "Calf Press on Leg Press",
           "sets": 4,
           "reps": "10-15",
@@ -371,6 +382,7 @@
           "note": "Balls of your feet on the bottom edge of the sled. Full stretch, 1-sec pause at the bottom."
         },
         {
+          "id": "day2.hanging-leg-raise",
           "name": "Hanging Leg Raise",
           "sets": 3,
           "reps": "10-15",
@@ -388,6 +400,7 @@
       "weekday": 4,
       "exercises": [
         {
+          "id": "day3.bench-press-barbell",
           "name": "Bench Press (Barbell)",
           "bench": "day3",
           "rest": 150,
@@ -395,6 +408,7 @@
           "note": "1-second pause on your chest every rep."
         },
         {
+          "id": "day3.bench-press-close-grip-barbell",
           "name": "Bench Press - Close Grip (Barbell)",
           "sets": 3,
           "reps": "6-8",
@@ -403,6 +417,7 @@
           "effort": "Stop 1–2 reps short."
         },
         {
+          "id": "day3.shoulder-press-dumbbell",
           "name": "Shoulder Press (Dumbbell)",
           "sets": 3,
           "reps": "8-12",
@@ -411,6 +426,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day3.cable-curl",
           "name": "Cable Curl",
           "sets": 3,
           "reps": "8-12",
@@ -419,6 +435,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day3.bicep-curl-dumbbell",
           "name": "Bicep Curl (Dumbbell)",
           "sets": 3,
           "reps": "8-12",
@@ -427,6 +444,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day3.triceps-extension-cable",
           "name": "Triceps Extension (Cable)",
           "sets": 3,
           "reps": "10-15",
@@ -444,6 +462,7 @@
       "weekday": 5,
       "exercises": [
         {
+          "id": "day4.romanian-deadlift-barbell",
           "name": "Romanian Deadlift (Barbell)",
           "sets": 4,
           "reps": "6-8",
@@ -453,6 +472,7 @@
           "note": "On the deadlift platform"
         },
         {
+          "id": "day4.hip-thrust-machine",
           "name": "Hip Thrust (Machine)",
           "sets": 3,
           "reps": "8-12",
@@ -462,6 +482,7 @@
           "note": "Booty builder. Squeeze 1 sec at the top."
         },
         {
+          "id": "day4.seated-leg-curl-machine",
           "name": "Seated Leg Curl (Machine)",
           "sets": 3,
           "reps": "10-12",
@@ -470,6 +491,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day4.walking-lunge-dumbbell",
           "name": "Walking Lunge (Dumbbell)",
           "sets": 2,
           "reps": "10/leg",
@@ -479,6 +501,7 @@
           "note": "On the turf"
         },
         {
+          "id": "day4.calf-raise-smith-machine",
           "name": "Calf Raise (Smith Machine)",
           "sets": 4,
           "reps": "10-15",
@@ -488,6 +511,7 @@
           "note": "Stand on a plate so your heels can drop below your toes."
         },
         {
+          "id": "day4.crunch-machine",
           "name": "Crunch (Machine)",
           "sets": 3,
           "reps": "10-15",
@@ -505,12 +529,14 @@
       "weekday": 6,
       "exercises": [
         {
+          "id": "day5.bench-press-barbell",
           "name": "Bench Press (Barbell)",
           "bench": "day5",
           "rest": 120,
           "effort": "Stop 1–2 reps short."
         },
         {
+          "id": "day5.chest-press-machine",
           "name": "Chest Press (Machine)",
           "sets": 3,
           "reps": "8-12",
@@ -519,6 +545,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day5.chest-dip",
           "name": "Chest Dip",
           "sets": 3,
           "reps": "6-12",
@@ -528,6 +555,7 @@
           "note": "Lean forward a little. Use the assisted dip machine if you can't get 6 clean bodyweight reps, and type the assist amount as the weight. Less assist over time = progress."
         },
         {
+          "id": "day5.incline-curl-dumbbell",
           "name": "Incline Curl (Dumbbell)",
           "sets": 3,
           "reps": "10-12",
@@ -536,6 +564,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day5.triceps-pushdown-bar",
           "name": "Triceps Pushdown (Bar)",
           "sets": 3,
           "reps": "10-15",
@@ -544,6 +573,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "day5.reverse-fly-machine",
           "name": "Reverse Fly (Machine)",
           "sets": 3,
           "reps": "12-15",
@@ -552,6 +582,7 @@
           "effort": "Last set to failure."
         },
         {
+          "id": "day5.cable-crunch",
           "name": "Cable Crunch",
           "sets": 3,
           "reps": "10-15",
@@ -568,6 +599,7 @@
       "weekday": null,
       "exercises": [
         {
+          "id": "arms.preacher-curl-barbell",
           "name": "Preacher Curl (Barbell)",
           "sets": 3,
           "reps": "8-12",
@@ -577,6 +609,7 @@
           "note": "Machine preacher curl works too. Slow on the way down."
         },
         {
+          "id": "arms.triceps-extension-cable",
           "name": "Triceps Extension (Cable)",
           "sets": 3,
           "reps": "10-15",
@@ -586,6 +619,7 @@
           "note": "Overhead with the rope"
         },
         {
+          "id": "arms.hammer-curl-dumbbell",
           "name": "Hammer Curl (Dumbbell)",
           "sets": 3,
           "reps": "8-12",
@@ -594,6 +628,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "arms.triceps-pushdown-cable",
           "name": "Triceps Pushdown (Cable)",
           "sets": 3,
           "reps": "10-15",
@@ -603,6 +638,7 @@
           "note": "Both arms, rope. 45 so you stay in range on all 3 sets."
         },
         {
+          "id": "arms.incline-curl-dumbbell",
           "name": "Incline Curl (Dumbbell)",
           "sets": 2,
           "reps": "10-12",
@@ -611,6 +647,7 @@
           "effort": "Last set to failure."
         },
         {
+          "id": "arms.reverse-fly-machine",
           "name": "Reverse Fly (Machine)",
           "sets": 3,
           "reps": "12-15",
@@ -619,6 +656,7 @@
           "effort": "Last set to failure."
         },
         {
+          "id": "arms.cable-crunch",
           "name": "Cable Crunch",
           "sets": 3,
           "reps": "10-15",
@@ -636,6 +674,7 @@
       "replaces": "day1",
       "exercises": [
         {
+          "id": "home-chest.dumbbell-fly",
           "name": "Dumbbell Fly",
           "sets": 3,
           "reps": "12-15",
@@ -645,6 +684,7 @@
           "note": "Goes first on purpose, so the 30s feel heavier on the presses. Slow on the way down, deep stretch."
         },
         {
+          "id": "home-chest.bench-press-dumbbell",
           "name": "Bench Press (Dumbbell)",
           "sets": 4,
           "reps": "12-20",
@@ -654,6 +694,7 @@
           "note": "3 sec down, 1 sec pause at the bottom, press hard."
         },
         {
+          "id": "home-chest.incline-bench-press-dumbbell",
           "name": "Incline Bench Press (Dumbbell)",
           "sets": 3,
           "reps": "12-15",
@@ -663,6 +704,7 @@
           "note": "Same tempo: 3 down, 1 pause."
         },
         {
+          "id": "home-chest.squeeze-press-dumbbell",
           "name": "Squeeze Press (Dumbbell)",
           "sets": 3,
           "reps": "12-15",
@@ -671,6 +713,7 @@
           "effort": "1 rep short. Last set to failure."
         },
         {
+          "id": "home-chest.deficit-push-up",
           "name": "Deficit Push-Up",
           "sets": 3,
           "reps": "10-25",
@@ -680,6 +723,7 @@
           "note": "Hands on the dumbbells. Loaded backpack once 25 is easy (log the pack weight)."
         },
         {
+          "id": "home-chest.skull-crusher-dumbbell",
           "name": "Skull Crusher (Dumbbell)",
           "sets": 3,
           "reps": "12-15",
@@ -698,6 +742,7 @@
       "optional": true,
       "exercises": [
         {
+          "id": "home-abs.reverse-crunch",
           "name": "Reverse Crunch",
           "sets": 3,
           "reps": "10-15",
@@ -707,6 +752,7 @@
           "note": "Curl your hips off the floor toward your chest. Slow on the way down, no swinging."
         },
         {
+          "id": "home-abs.crunch",
           "name": "Crunch",
           "sets": 3,
           "reps": "12-20",
@@ -716,6 +762,7 @@
           "note": "Lower back stays down. Squeeze 2 sec at the top."
         },
         {
+          "id": "home-abs.lying-leg-raise",
           "name": "Lying Leg Raise",
           "sets": 3,
           "reps": "10-15",
@@ -725,6 +772,7 @@
           "note": "Hands under your hips. Lower until your back starts to lift, then stop."
         },
         {
+          "id": "home-abs.side-plank",
           "name": "Side Plank",
           "sets": 2,
           "reps": "30-45 sec/side",
@@ -734,6 +782,7 @@
           "note": "Log seconds as reps."
         },
         {
+          "id": "home-abs.dead-bug",
           "name": "Dead Bug",
           "sets": 2,
           "reps": "8-10/side",
@@ -752,6 +801,7 @@
       "optional": true,
       "exercises": [
         {
+          "id": "gym-abs.hanging-leg-raise",
           "name": "Hanging Leg Raise",
           "sets": 3,
           "reps": "10-15",
@@ -761,6 +811,7 @@
           "note": "Pull-up bar. Bend your knees if straight legs get sloppy."
         },
         {
+          "id": "gym-abs.cable-crunch",
           "name": "Cable Crunch",
           "sets": 3,
           "reps": "10-15",
@@ -769,6 +820,7 @@
           "effort": "To failure."
         },
         {
+          "id": "gym-abs.crunch-machine",
           "name": "Crunch (Machine)",
           "sets": 3,
           "reps": "10-15",
@@ -778,6 +830,7 @@
           "note": "Sit-up machine"
         },
         {
+          "id": "gym-abs.plank-weighted",
           "name": "Plank (Weighted)",
           "sets": 3,
           "reps": "30-60",
@@ -787,6 +840,7 @@
           "note": "Log seconds as reps. Add a plate on your back once 60 seconds is easy."
         },
         {
+          "id": "gym-abs.side-plank",
           "name": "Side Plank",
           "sets": 2,
           "reps": "30-45 sec/side",

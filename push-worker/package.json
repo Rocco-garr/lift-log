@@ -1,0 +1,1 @@
+{ "name": "lift-log-push", "private": true, "scripts": { "deploy": "wrangler deploy" }, "devDependencies": { "wrangler": "^4.0.0" } }

@@ -1,50 +1,49 @@
 # Lift Log
 
-Rocco's workout logger: a single-file PWA served by GitHub Pages from `main`, installable to the iPhone home screen, works offline. One program, one goal: a 185 lb bench. Each finished workout is backed up to a private GitHub repo, where Claude reads it for the weekly review.
+Rocco's workout app: a web app served by GitHub Pages from `main`, installed on the iPhone home screen, works offline. No build step and no outside code.
 
-## Files
+**This repo is public. Never commit a token, a key, or anything personal (bodyweight, height, health, notes).** Those stay on the phone and in the private repo `lift-log-data`.
 
-| File | Purpose |
+## How it fits together
+
+| Where | What |
 |---|---|
-| `index.html` | The whole app: workout templates, set logging, rest timer, How/Swap buttons, Progress tab, GitHub backup. |
-| `plan.json` | The program (below). Fetched network-first, so edits show up the next time the phone is online. |
-| `sw.js` | Service worker; caches the app shell for offline use. |
-| `manifest.webmanifest`, `icon-192.png`, `icon-512.png`, `apple-touch-icon.png` | PWA install metadata and icons. |
-| `.claude/skills/weekly-review/SKILL.md` | The Sunday review procedure Claude follows (`/weekly-review`). |
+| `index.html` | Page shell, security policy (CSP), dark launch screens |
+| `js/boot.js` | Safety net. Shows a repair screen if the app hasn't started in 7 seconds or crashes on start. Depends on nothing |
+| `js/app.js` | Screens: today, workouts, edit, logging, finish. Start-up is at the bottom |
+| `js/coach.js` | The trainer. Pure functions, no DOM or network. `js/evidence.js` holds the studies it cites |
+| `js/plan.js` | `plan.json` with the lifter's own edits laid on top |
+| `js/store.js` | Saving: localStorage, a second copy in IndexedDB, and backup to the private repo |
+| `js/progress.js`, `coachview.js`, `sheets.js`, `charts.js`, `timer.js`, `ui.js` | Progress tab, Trainer tab and settings, pop-ups, graphs, rest timer, shared pieces |
+| `plan.json` | The program. Rewritten by the Sunday review |
+| `data/` | `exercises.json` (284 exercises), `workouts.json` (ready-made workouts by place) |
+| `push-worker/` | Cloudflare worker that rings the rest timer on a locked phone |
+| `sw.js` | Offline copy. **Bump `VERSION` whenever anything except `plan.json` changes**, and add new files to `SHELL` |
+| `.claude/skills/weekly-review/` | The Sunday review |
 
-**Bump `VERSION` in `sw.js` whenever `index.html` or `sw.js` changes**, or phones never get the "New version ready" banner. `plan.json` edits need no bump.
+## Rules that must hold
+
+1. **One goal at a time.** Every target comes from one row of `GOALS`. The protected bench only adds checks about bench.
+2. **His edits win** over the Sunday review. They are stored as differences, keyed by the permanent `id` on each exercise in `plan.json`.
+3. **The trainer never blocks.** It says it once, shows how solid the evidence is, and can be hidden.
+4. **An update never applies itself during a workout.** The app shows a banner and waits for a tap.
+5. **No secrets in code, no third-party scripts.** The CSP allows this site and `api.github.com` only. Adding a host means editing `connect-src` in `index.html`.
+
+## Tests
+
+`node --test tests/*.mjs` checks the trainer's rules and the data files. `push-worker/worker.test.mjs` runs the worker in Cloudflare's runtime (instructions at the top of the file).
 
 ## plan.json
 
-| Field | What it holds |
-|---|---|
-| `updated` | Date of the last edit (YYYY-MM-DD). |
-| `goal`, `startMax` | Target bench (185) and the estimated max the plan started from (170). |
-| `startDate` | A Monday. Plan week N = Monday–Sunday blocks counted from here, 1-based; before it is week 0. |
-| `note` | Standing coach note shown in the app. |
-| `review` | `null`, or the last weekly review: `{week, date, summary, changes[], next}`, written for the lifter. |
-| `graphs` | Exercise names charted on the Progress tab. |
-| `benchWeeks` | One entry per plan week: `{week, label, day1:{sets,reps,weight,note?}, day3:{…}, day5:{…}}`. Template exercises with `"bench": "day1"` etc. take their sets/reps/weight from here. |
-| `templates` | 5 workouts (`day1`…`day5`; `weekday` 1=Mon, 2=Tue, 4=Thu, 5=Fri, 6=Sat), plus extras: `arms` (any day), `home-chest` (any day, `"replaces": "day1"`: a dumbbell-only home chest day that counts as Day 1; weights capped at 30 lb, and the review holds Day 1 bench that week) and optional Sunday abs (`home-abs`, `gym-abs`, `"optional": true`, `weekday` 0) that don't count toward the week and are skipped by the weekly review. Each has exercises `{name, sets, reps, weight, rest, effort, note?}`. `reps` is a range (`"8-12"`) or fixed (`"10"`, `"10/leg"`); `weight: null` means find it. |
-| `library` | One entry per exercise, keyed by exact name: `{m` muscle, `e` equipment, `inc` lb to add when every set hits the top of the range (dumbbells: per hand), `how` form cues, `swaps` replacement names, `main?}`. Powers the in-app How and Swap buttons. Every template exercise and swap target must be a key here. |
+`updated`, `goal` (185), `startMax`, `startDate` (a Monday; plan week N counts from it), `note`, `review` `{week,date,summary,changes[],next}`, `graphs`, `benchWeeks[]` `{week,label,day1,day3,day5: {sets,reps,weight,note?}}`, `templates[]` (`day1`–`day5` with `weekday`, plus extras; `optional` ones don't count toward the week; `replaces` counts as another day), `library{}` (form cues, weight step `inc`, swaps). Template exercises: `{id, name, sets, reps, weight, rest, effort, note?}`; `"bench":"day1"` takes that week's numbers from `benchWeeks`.
 
-Progression: accessories use double progression (every set at the top of the range → add `inc`; set 1 below the bottom → take `inc` off). Big lifts stop 1–2 reps short; machines and cables take the last set to failure. Bench never goes to failure and follows `benchWeeks` exactly. Estimated 1RM everywhere is Epley, `w × (1 + r/30)`, for 1–15 reps.
+## Private repo: `lift-log-data`
 
-## Data repo (private): `Rocco-garr/lift-log-data`
+- `sessions/<id>.json`: one finished workout. `{id, templateId, templateName, status, date, startedAt, finishedAt, week, goal?, feel?, notes?, prs?, exercises[]: {name, swappedFrom?, note?, target, sets[{w, r, mi?}]}}`. `w` 0 is bodyweight. For cardio `r` is minutes and `mi` miles; for holds `r` is seconds. On assisted dips and pull-ups `w` is the machine's help.
+- `app/changes.json`: goal, plan edits, own workouts and exercises, weigh-ins.
 
-The app writes one file per finished workout to `sessions/<id>.json` using a fine-grained GitHub token (Settings tab; scoped to that repo only; stored on the phone). Workouts also stay on the phone, so a missing token just means "not backed up". Session format:
+The phone reaches it with a fine-grained GitHub token that can only read and write that one repo. The app won't take a new classic token and warns if an old one is saved.
 
-```
-id, templateId (day1–day5), templateName, status, date (YYYY-MM-DD), startedAt/finishedAt (ISO),
-week (plan week when logged, 0 = before the plan), feel ("Easy"|"Good"|"Hard"|"Beat up", optional),
-notes (free text for Claude, optional), prs ([{name, v, prev, set}] new estimated maxes, optional),
-exercises[]: {name, swappedFrom? (template exercise it replaced), note, target {sets, reps, weight, rest}, sets [{w, r}]}   (w 0 = bodyweight)
-```
+## Credits
 
-## Weekly review
-
-Every Sunday evening (America/Chicago) a scheduled task in Claude Code runs `/weekly-review` in a fresh cloud session; it can also be run by hand. The skill pulls the week's sessions from the data repo, judges attendance, the bench against `benchWeeks`, and every accessory against its rep range, then edits `plan.json` on `main` (next week's bench weights, accessory weights, stalled-exercise swaps, `review`, `updated`) and pushes. The app picks up the new plan the next time it is online. Rules live in `.claude/skills/weekly-review/SKILL.md`.
-
-## Swaps
-
-The Swap button replaces an exercise with one of its `library[...].swaps`. The choice is stored on the phone (localStorage), so it survives app updates but not a device change; Settings has an Undo button. Each logged exercise records `swappedFrom` so the review can see it, and a swap used two weeks in a row gets written into the template by the review.
+Exercise photos and instructions: [free-exercise-db](https://github.com/yuhonas/free-exercise-db), public domain. Typeface: Archivo, SIL Open Font License (`fonts/OFL.txt`).
