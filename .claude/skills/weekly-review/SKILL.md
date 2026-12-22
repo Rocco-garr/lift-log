@@ -121,7 +121,7 @@ Judge each template from its own sessions first (`templateId`), because the same
 | set 1 < bottom of the range | `weight −= inc` |
 | anything else, or not trained this week | hold |
 | template `weight` is `null` | set it to the weight logged on the last set |
-| home templates (id starts `home-`; the heaviest dumbbells he has logged at home are 35 lb) | never raise a weight above 35 unless he logs a heavier one there, never stall-swap, and never rename the exercises. At 35 with every set at the top: leave it and suggest a slower tempo or more reps in `next`. Fill in `null` weights normally. |
+| home templates (id starts `home-`; the heaviest dumbbells he has logged at home are 35 lb; he also has a pull-up bar and a bench that goes from incline to decline) | never raise a weight above 35 unless he logs a heavier one there, never stall-swap, and never rename the exercises. At 35 with every set at the top: leave it and suggest a slower tempo or more reps in `next`. Fill in `null` weights normally. |
 | bodyweight (library `e` "Bodyweight", or logged `w` 0) and every set at top | leave `weight`; in `next` suggest added load (dumbbell between the feet, plate on the back), or more reps if `inc` is 0 |
 | assisted (the note says to log the assist as the weight) | inverted: every set at top → assist − inc; set 1 below bottom → assist + inc; at 0 it's bodyweight |
 | same weight, no increase possible, 3 consecutive weeks | **stalled.** Main lifts (`library[name].main`): narrow the range one notch (8-12 → 6-10, 10-15 → 8-12). Isolation/machine work: swap for the first `library[name].swaps` entry not already in any template; keep sets/reps/rest/effort, `weight` null unless it was logged before. Say why in `changes`. |

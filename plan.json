@@ -751,14 +751,34 @@
       "replaces": "day2",
       "exercises": [
         {
-          "id": "home-day2.reverse-crunch",
-          "name": "Reverse Crunch",
+          "id": "home-day2.hanging-leg-raise",
+          "name": "Hanging Leg Raise",
+          "sets": 3,
+          "reps": "8-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "1–2 reps short.",
+          "note": "Pull-up bar. Bend your knees if straight legs get sloppy."
+        },
+        {
+          "id": "home-day2.decline-crunch",
+          "name": "Decline Crunch",
           "sets": 3,
           "reps": "10-15",
           "weight": null,
           "rest": 45,
           "effort": "1–2 reps short.",
-          "note": "Curl your hips off the floor. Slow on the way down."
+          "note": "Needs something to hook your feet under. If your bench doesn't have it, swap to regular crunches."
+        },
+        {
+          "id": "home-day2.decline-reverse-crunch",
+          "name": "Decline Reverse Crunch",
+          "sets": 3,
+          "reps": "10-15",
+          "weight": null,
+          "rest": 45,
+          "effort": "1–2 reps short.",
+          "note": "Head at the high end, hold the bench behind you."
         },
         {
           "id": "home-day2.bicycle-crunch",
@@ -770,16 +790,6 @@
           "effort": "1–2 reps short."
         },
         {
-          "id": "home-day2.lying-leg-raise",
-          "name": "Lying Leg Raise",
-          "sets": 3,
-          "reps": "10-15",
-          "weight": null,
-          "rest": 45,
-          "effort": "1–2 reps short.",
-          "note": "Stop before your lower back lifts."
-        },
-        {
           "id": "home-day2.side-plank",
           "name": "Side Plank",
           "sets": 2,
@@ -788,15 +798,6 @@
           "rest": 30,
           "effort": "Hold the full time.",
           "note": "Seconds, each side."
-        },
-        {
-          "id": "home-day2.dead-bug",
-          "name": "Dead Bug",
-          "sets": 2,
-          "reps": "8-12/side",
-          "weight": null,
-          "rest": 30,
-          "effort": "Slow and controlled."
         },
         {
           "id": "home-day2.superman-back-extension",
@@ -892,29 +893,30 @@
           "note": "The only leg work here. It covers your hamstrings without wiping you out. Skip it if you feel rough."
         },
         {
-          "id": "home-day4.crunch",
-          "name": "Crunch",
+          "id": "home-day4.hanging-knee-raise",
+          "name": "Hanging Knee Raise",
           "sets": 3,
-          "reps": "12-20",
+          "reps": "10-20",
+          "weight": null,
+          "rest": 60,
+          "effort": "1–2 reps short.",
+          "note": "Pull-up bar. Curl your hips up, don't just lift your knees."
+        },
+        {
+          "id": "home-day4.decline-crunch",
+          "name": "Decline Crunch",
+          "sets": 3,
+          "reps": "10-15",
           "weight": null,
           "rest": 45,
           "effort": "1–2 reps short.",
-          "note": "Hold a dumbbell on your chest once 20 is easy."
+          "note": "Needs something to hook your feet under. If your bench doesn't have it, swap to regular crunches."
         },
         {
           "id": "home-day4.russian-twist",
           "name": "Russian Twist",
           "sets": 3,
           "reps": "10-15/side",
-          "weight": null,
-          "rest": 45,
-          "effort": "1–2 reps short."
-        },
-        {
-          "id": "home-day4.lying-leg-raise",
-          "name": "Lying Leg Raise",
-          "sets": 3,
-          "reps": "10-15",
           "weight": null,
           "rest": 45,
           "effort": "1–2 reps short."
@@ -1072,34 +1074,34 @@
       "optional": true,
       "exercises": [
         {
-          "id": "home-abs.reverse-crunch",
-          "name": "Reverse Crunch",
+          "id": "home-abs.hanging-leg-raise",
+          "name": "Hanging Leg Raise",
+          "sets": 3,
+          "reps": "8-15",
+          "weight": null,
+          "rest": 60,
+          "effort": "Last set to failure.",
+          "note": "Pull-up bar. Bend your knees if straight legs get sloppy."
+        },
+        {
+          "id": "home-abs.decline-crunch",
+          "name": "Decline Crunch",
           "sets": 3,
           "reps": "10-15",
           "weight": null,
           "rest": 45,
           "effort": "Last set to failure.",
-          "note": "Curl your hips off the floor toward your chest. Slow on the way down, no swinging."
+          "note": "Needs something to hook your feet under. If your bench doesn't have it, swap to regular crunches."
         },
         {
-          "id": "home-abs.crunch",
-          "name": "Crunch",
-          "sets": 3,
-          "reps": "12-20",
-          "weight": null,
-          "rest": 45,
-          "effort": "Last set to failure.",
-          "note": "Lower back stays down. Squeeze 2 sec at the top."
-        },
-        {
-          "id": "home-abs.lying-leg-raise",
-          "name": "Lying Leg Raise",
+          "id": "home-abs.decline-reverse-crunch",
+          "name": "Decline Reverse Crunch",
           "sets": 3,
           "reps": "10-15",
           "weight": null,
           "rest": 45,
           "effort": "1–2 reps short.",
-          "note": "Hands under your hips. Lower until your back starts to lift, then stop."
+          "note": "Head at the high end, hold the bench behind you."
         },
         {
           "id": "home-abs.side-plank",
@@ -2024,6 +2026,27 @@
       "swaps": [
         "Romanian Deadlift (Dumbbell)",
         "Reverse Fly (Dumbbell)"
+      ]
+    },
+    "Decline Crunch": {
+      "m": "Abs",
+      "e": "Bodyweight",
+      "inc": 5,
+      "how": "Bench set to a slight decline, feet hooked so you can't slide. Curl your ribs toward your hips, squeeze for a second, lower slow. Hold a dumbbell on your chest once 15 is easy.",
+      "swaps": [
+        "Crunch",
+        "Decline Reverse Crunch"
+      ]
+    },
+    "Decline Reverse Crunch": {
+      "m": "Abs",
+      "e": "Bodyweight",
+      "inc": 0,
+      "how": "Lie with your head at the high end of a slight decline and hold the bench behind your head. Curl your knees toward your chest until your hips lift off, lower slow. No swinging.",
+      "swaps": [
+        "Reverse Crunch",
+        "Hanging Knee Raise",
+        "Lying Leg Raise"
       ]
     }
   }

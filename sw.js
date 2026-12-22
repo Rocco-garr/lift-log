@@ -1,5 +1,5 @@
 // Lift Log service worker: the app opens from the phone, not the network. Bump VERSION on every app change.
-const VERSION = "ll-v9", PHOTOS = "ll-photos-1";
+const VERSION = "ll-v10", PHOTOS = "ll-photos-1";
 const SHELL = ["./","index.html","manifest.webmanifest","plan.json","css/app.css","fonts/archivo.woff2","data/exercises.json","data/workouts.json","js/boot.js","js/config.js","js/store.js","js/plan.js","js/coach.js","js/evidence.js","js/ui.js","js/charts.js","js/timer.js","js/sheets.js","js/progress.js","js/coachview.js","js/app.js","icon-192.png","icon-512.png","apple-touch-icon.png"];
 const root = new URL("./", self.location).href;
 

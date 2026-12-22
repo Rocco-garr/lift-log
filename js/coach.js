@@ -283,12 +283,12 @@ export function insights(ctx){
 }
 
 /* ---------- places ---------- */
-export const PLACES = { gym:{ name:"Gym" }, home:{ name:"Home", note:"Dumbbells to 35 lb and a bench" }, none:{ name:"No equipment" } };
+export const PLACES = { gym:{ name:"Gym" }, home:{ name:"Home", note:"Dumbbells to 35 lb, a pull-up bar, and a bench that goes from incline to decline" }, none:{ name:"No equipment" } };
 const AT_HOME=new Set(["Dumbbell","Bodyweight"]);
 export function canDoAt(L, place){
   if (!L) return false; if (place==="gym") return !["pool","bike"].includes(L.needs);
   if (place==="none") return L.e==="Bodyweight" && (!L.needs || L.needs==="pack");
-  return AT_HOME.has(L.e) && (!L.needs || ["bench","pack","rope"].includes(L.needs));
+  return AT_HOME.has(L.e) && (!L.needs || ["bench","declinebench","bar","pack","rope"].includes(L.needs));
 }
 const NEAR={ vpull:["row","pullover"], pullover:["row"], dip:["hpress","tridip"], tridip:["tri","cgpress"], cgpress:["hpress","tri"], legpress:["squat","lunge"], legext:["squat","lunge"], legcurl:["hinge","thrust"], adduct:["sumo"], abduct:["glute","thrust"], glute:["thrust"], ifly:["ipress","fly","hpress"], ipress:["hpress"], fly:["hpress"], dead:["hinge"], power:["squat","hinge"], tri:["cgpress","tridip"], hinge:["thrust","legcurl"], side:["vpress"], front:["vpress"], vpress:["ipress","hpress"], rear:["row","lowback"], row:["lowback"], squat:["lunge"], sumo:["squat"], curl:["hammer"], hammer:["curl"], shrug:["row"], thrust:["glute"], obl:["core","abs"], core:["abs"], run:["cond"], bike:["cond"], stairs:["cond"], ellip:["cond"], rowc:["cond"], walk:["cond"] };
 export function moveTo(exs, place, names, lib){                                   // same workout, different place
